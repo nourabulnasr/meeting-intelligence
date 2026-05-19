@@ -1,0 +1,22 @@
+{
+  "session_id": "e7474e86-685d-428c-a32c-8608ffe812dd",
+  "meeting_id": 14,
+  "language": "en",
+  "duration_s": 3.0,
+  "transcript": "",
+  "entities": [],
+  "topics": [],
+  "sentiment": {
+    "overall": "neutral",
+    "per_segment": []
+  },
+  "speaker_turns": [],
+  "insights": {
+    "key_decisions": [],
+    "action_items": [],
+    "risks": [],
+    "open_questions": [],
+    "dominant_topics": [],
+    "context_references": 0
+  }
+}

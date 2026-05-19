@@ -1,0 +1,953 @@
+{
+  "session_id": "9fc2393b-cd70-4087-9f62-2683dd75df4f",
+  "meeting_id": 15,
+  "language": "en",
+  "duration_s": 300.65,
+  "transcript": "Thank you very much. I'm going to call the meeting to order at exactly 6 p.m This is the armed Springfield meeting in agenda for April the 15th of 2026 Soul titled the 2026 financial plan the hearing all of council is present as well as our financial officer CEO assistant CEO in the capacity of running the computers and And Holly sorry Holly didn't get your whole title there, but I'd say assistant financial officer there This is going to be a meeting that's regarding only the financial plan Draft for April the 8th. So if we can go to item number three Everybody should have a copy of that. We'll have it on there as an overhead but the presentation is going to be conducted by Our Amram and they will turn it over to Amram Thank you. We have that. Good evening everyone We're presenting the 2026 Financial plan We have Some slides to go through So this is the 2026 financial plan presentation to council and to Our residents today or Wednesday April the 15th 2026 Next slide Welcome to the 2026 financial plan hearing for the Iron Rock Springfield This prevents presentation provides further information that supports the budgeted figures in the financial plan The goal is to help residents understand council and management rationale behind the numbers that make up the budget Next slide So we're going through some of the assessment and property tax mill rate Details that we have on the slide We have a chart here Two charts on the left. We have a table that shows a historical assessment figures for the last 10 years from 2017 to 2026 And it shows the assessment The movement in assessment that is the changes in assessments from year to year and years that are Or that where assessment years In aesthetics So 2026 It's not a reassessment here The RM assessment is two billion and 52 million That we have there on the right hand side we have a chart that compares the movement in assessment to the movement in mill rate And we can see on the far right and 2025 When we it was a reassessment here and there was a decrease in mill rates of 3.16 percent In 2026 the budget that is presented to council and to our residents Is with a proposed Mill rate increase of two percent next slide please On this slide we're showing a comparison of the municipal tax portion of the bill versus the school division education portion which includes the education support levy and the levy for the school division So school division tax is 56 percent of the total bill And the RM municipal tax is 44 percent of the tax bill next slide please And here again is a further breakdown of the composition of of tax to our residents On the residential It is broken down on the left hand side we have the municipal tax is when we compare the municipal tax To the school tax and the education support levy separately municipal tax 33 percent of the total school division 42 percent Education support levy 25 percent And then on the right side of this slide also That is the for the left sides for commercial residential on the right We have the example for commercial municipal tax 35 percent Education support levy 24 and school division 41 percent next slide Here we have examples of how the property tax is calculated and for",
+  "entities": [
+    {
+      "text": "2026",
+      "label": "DATE",
+      "frequency": 7,
+      "context": "This is the armed Springfield meeting in agenda for April the 15th of 2026 Soul titled the 2026 financial plan the hearing all of council is present as well as our financial officer CEO assistant CEO in the capacity of running the computers and And Holly sorry Holly didn't get your whole title there, but I'd say assistant financial officer there This is going to be a meeting that's regarding only the financial plan Draft for April the 8th."
+    },
+    {
+      "text": "Springfield",
+      "label": "GPE",
+      "frequency": 1,
+      "context": "This is the armed Springfield meeting in agenda for April the 15th of 2026 Soul titled the 2026 financial plan the hearing all of council is present as well as our financial officer CEO assistant CEO in the capacity of running the computers and And Holly sorry Holly didn't get your whole title there, but I'd say assistant financial officer there This is going to be a meeting that's regarding only the financial plan Draft for April the 8th."
+    },
+    {
+      "text": "April the 15th of 2026 Soul",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "This is the armed Springfield meeting in agenda for April the 15th of 2026 Soul titled the 2026 financial plan the hearing all of council is present as well as our financial officer CEO assistant CEO in the capacity of running the computers and And Holly sorry Holly didn't get your whole title there, but I'd say assistant financial officer there This is going to be a meeting that's regarding only the financial plan Draft for April the 8th."
+    },
+    {
+      "text": "Holly",
+      "label": "PERSON",
+      "frequency": 1,
+      "context": "This is the armed Springfield meeting in agenda for April the 15th of 2026 Soul titled the 2026 financial plan the hearing all of council is present as well as our financial officer CEO assistant CEO in the capacity of running the computers and And Holly sorry Holly didn't get your whole title there, but I'd say assistant financial officer there This is going to be a meeting that's regarding only the financial plan Draft for April the 8th."
+    },
+    {
+      "text": "Draft",
+      "label": "PERSON",
+      "frequency": 1,
+      "context": "This is the armed Springfield meeting in agenda for April the 15th of 2026 Soul titled the 2026 financial plan the hearing all of council is present as well as our financial officer CEO assistant CEO in the capacity of running the computers and And Holly sorry Holly didn't get your whole title there, but I'd say assistant financial officer there This is going to be a meeting that's regarding only the financial plan Draft for April the 8th."
+    },
+    {
+      "text": "April the 8th",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "This is the armed Springfield meeting in agenda for April the 15th of 2026 Soul titled the 2026 financial plan the hearing all of council is present as well as our financial officer CEO assistant CEO in the capacity of running the computers and And Holly sorry Holly didn't get your whole title there, but I'd say assistant financial officer there This is going to be a meeting that's regarding only the financial plan Draft for April the 8th."
+    },
+    {
+      "text": "three",
+      "label": "CARDINAL",
+      "frequency": 1,
+      "context": "So if we can go to item number three Everybody should have a copy of that."
+    },
+    {
+      "text": "Our Amram",
+      "label": "PERSON",
+      "frequency": 1,
+      "context": "We'll have it on there as an overhead but the presentation is going to be conducted by Our Amram and they will turn it over to Amram Thank you."
+    },
+    {
+      "text": "evening",
+      "label": "TIME",
+      "frequency": 1,
+      "context": "Good evening everyone We're presenting the 2026 Financial plan We have Some slides to go through So this is the 2026 financial plan presentation to council and to Our residents today or Wednesday April the 15th 2026"
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "Good evening everyone We're presenting the 2026 Financial plan We have Some slides to go through So this is the 2026 financial plan presentation to council and to Our residents today or Wednesday April the 15th 2026"
+    },
+    {
+      "text": "Wednesday April the 15th 2026",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "Good evening everyone We're presenting the 2026 Financial plan We have Some slides to go through So this is the 2026 financial plan presentation to council and to Our residents today or Wednesday April the 15th 2026"
+    },
+    {
+      "text": "Next",
+      "label": "ORG",
+      "frequency": 1,
+      "context": "Next slide Welcome to the 2026 financial plan hearing for the Iron Rock Springfield This prevents presentation provides further information that supports the budgeted figures in the financial plan The goal is to help residents understand council and management rationale behind the numbers that make up the budget Next slide"
+    },
+    {
+      "text": "Two",
+      "label": "CARDINAL",
+      "frequency": 1,
+      "context": "So we're going through some of the assessment and property tax mill rate Details that we have on the slide We have a chart here Two charts on the left."
+    },
+    {
+      "text": "the last 10 years from 2017",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "We have a table that shows a historical assessment figures for the last 10 years from 2017 to 2026 And it shows the assessment The movement in assessment that is the changes in assessments from year to year and years that are Or that where assessment years In aesthetics"
+    },
+    {
+      "text": "year",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "We have a table that shows a historical assessment figures for the last 10 years from 2017 to 2026 And it shows the assessment The movement in assessment that is the changes in assessments from year to year and years that are Or that where assessment years In aesthetics"
+    },
+    {
+      "text": "years",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "We have a table that shows a historical assessment figures for the last 10 years from 2017 to 2026 And it shows the assessment The movement in assessment that is the changes in assessments from year to year and years that are Or that where assessment years In aesthetics"
+    },
+    {
+      "text": "two billion",
+      "label": "MONEY",
+      "frequency": 1,
+      "context": "It's not a reassessment here The RM assessment is two billion and 52 million That we have there on the right hand side we have a chart that compares the movement in assessment to the movement in mill rate"
+    },
+    {
+      "text": "52 million",
+      "label": "CARDINAL",
+      "frequency": 1,
+      "context": "It's not a reassessment here The RM assessment is two billion and 52 million That we have there on the right hand side we have a chart that compares the movement in assessment to the movement in mill rate"
+    },
+    {
+      "text": "2025",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "And we can see on the far right and 2025 When we it was a reassessment here and there was a decrease in mill rates of 3.16 percent In 2026 the budget that is presented to council and to our residents Is with a proposed Mill rate increase of two percent next slide please On this slide we're showing a comparison of the municipal tax portion of the bill versus the school division education portion which includes the education support levy and the levy for the school division So school division tax is 56 percent of the total bill"
+    },
+    {
+      "text": "3.16 percent",
+      "label": "PERCENT",
+      "frequency": 1,
+      "context": "And we can see on the far right and 2025 When we it was a reassessment here and there was a decrease in mill rates of 3.16 percent In 2026 the budget that is presented to council and to our residents Is with a proposed Mill rate increase of two percent next slide please On this slide we're showing a comparison of the municipal tax portion of the bill versus the school division education portion which includes the education support levy and the levy for the school division So school division tax is 56 percent of the total bill"
+    },
+    {
+      "text": "Mill",
+      "label": "PERSON",
+      "frequency": 1,
+      "context": "And we can see on the far right and 2025 When we it was a reassessment here and there was a decrease in mill rates of 3.16 percent In 2026 the budget that is presented to council and to our residents Is with a proposed Mill rate increase of two percent next slide please On this slide we're showing a comparison of the municipal tax portion of the bill versus the school division education portion which includes the education support levy and the levy for the school division So school division tax is 56 percent of the total bill"
+    },
+    {
+      "text": "two percent",
+      "label": "PERCENT",
+      "frequency": 1,
+      "context": "And we can see on the far right and 2025 When we it was a reassessment here and there was a decrease in mill rates of 3.16 percent In 2026 the budget that is presented to council and to our residents Is with a proposed Mill rate increase of two percent next slide please On this slide we're showing a comparison of the municipal tax portion of the bill versus the school division education portion which includes the education support levy and the levy for the school division So school division tax is 56 percent of the total bill"
+    },
+    {
+      "text": "56 percent",
+      "label": "PERCENT",
+      "frequency": 1,
+      "context": "And we can see on the far right and 2025 When we it was a reassessment here and there was a decrease in mill rates of 3.16 percent In 2026 the budget that is presented to council and to our residents Is with a proposed Mill rate increase of two percent next slide please On this slide we're showing a comparison of the municipal tax portion of the bill versus the school division education portion which includes the education support levy and the levy for the school division So school division tax is 56 percent of the total bill"
+    },
+    {
+      "text": "44 percent",
+      "label": "PERCENT",
+      "frequency": 1,
+      "context": "And the RM municipal tax is 44 percent of the tax bill next slide"
+    },
+    {
+      "text": "33 percent",
+      "label": "PERCENT",
+      "frequency": 1,
+      "context": "And here again is a further breakdown of the composition of of tax to our residents On the residential It is broken down on the left hand side we have the municipal tax is when we compare the municipal tax To the school tax and the education support levy separately municipal tax 33 percent of the total school division 42 percent Education support levy 25 percent"
+    },
+    {
+      "text": "42 percent",
+      "label": "PERCENT",
+      "frequency": 1,
+      "context": "And here again is a further breakdown of the composition of of tax to our residents On the residential It is broken down on the left hand side we have the municipal tax is when we compare the municipal tax To the school tax and the education support levy separately municipal tax 33 percent of the total school division 42 percent Education support levy 25 percent"
+    },
+    {
+      "text": "25 percent",
+      "label": "PERCENT",
+      "frequency": 1,
+      "context": "And here again is a further breakdown of the composition of of tax to our residents On the residential It is broken down on the left hand side we have the municipal tax is when we compare the municipal tax To the school tax and the education support levy separately municipal tax 33 percent of the total school division 42 percent Education support levy 25 percent"
+    },
+    {
+      "text": "35 percent",
+      "label": "PERCENT",
+      "frequency": 1,
+      "context": "And then on the right side of this slide also That is the for the left sides for commercial residential on the right We have the example for commercial municipal tax 35 percent Education support levy 24 and school division 41 percent next slide"
+    },
+    {
+      "text": "24",
+      "label": "CARDINAL",
+      "frequency": 1,
+      "context": "And then on the right side of this slide also That is the for the left sides for commercial residential on the right We have the example for commercial municipal tax 35 percent Education support levy 24 and school division 41 percent next slide"
+    },
+    {
+      "text": "41 percent",
+      "label": "PERCENT",
+      "frequency": 1,
+      "context": "And then on the right side of this slide also That is the for the left sides for commercial residential on the right We have the example for commercial municipal tax 35 percent Education support levy 24 and school division 41 percent next slide"
+    }
+  ],
+  "topics": [
+    "council",
+    "our residents",
+    "the movement",
+    "april",
+    "the 2026 financial plan",
+    "the budget",
+    "the assessment",
+    "a chart",
+    "assessment",
+    "year"
+  ],
+  "sentiment": {
+    "overall": "neutral",
+    "per_segment": [
+      {
+        "segment_index": 0,
+        "score": "neutral",
+        "text_preview": "Thank you very much. I'm going to call the meeting to order "
+      },
+      {
+        "segment_index": 1,
+        "score": "neutral",
+        "text_preview": "This is the armed Springfield meeting in agenda for April th"
+      },
+      {
+        "segment_index": 2,
+        "score": "neutral",
+        "text_preview": "Soul titled the 2026 financial plan the hearing all of counc"
+      },
+      {
+        "segment_index": 3,
+        "score": "neutral",
+        "text_preview": "CEO assistant CEO"
+      },
+      {
+        "segment_index": 4,
+        "score": "neutral",
+        "text_preview": "in the capacity of running the computers and"
+      },
+      {
+        "segment_index": 5,
+        "score": "neutral",
+        "text_preview": "And Holly sorry Holly didn't get your whole title there, but"
+      },
+      {
+        "segment_index": 6,
+        "score": "neutral",
+        "text_preview": "This is going to be a meeting that's regarding only the fina"
+      },
+      {
+        "segment_index": 7,
+        "score": "neutral",
+        "text_preview": "Draft for April the 8th. So if we can go to item number thre"
+      },
+      {
+        "segment_index": 8,
+        "score": "neutral",
+        "text_preview": "Everybody should have a copy of that. We'll have it on there"
+      },
+      {
+        "segment_index": 9,
+        "score": "neutral",
+        "text_preview": "but the presentation is going to be conducted by"
+      },
+      {
+        "segment_index": 10,
+        "score": "neutral",
+        "text_preview": "Our"
+      },
+      {
+        "segment_index": 11,
+        "score": "neutral",
+        "text_preview": "Amram and they will turn it over to Amram"
+      },
+      {
+        "segment_index": 12,
+        "score": "positive",
+        "text_preview": "Thank you. We have that. Good evening everyone"
+      },
+      {
+        "segment_index": 13,
+        "score": "neutral",
+        "text_preview": "We're presenting the 2026"
+      },
+      {
+        "segment_index": 14,
+        "score": "neutral",
+        "text_preview": "Financial plan"
+      },
+      {
+        "segment_index": 15,
+        "score": "neutral",
+        "text_preview": "We have"
+      },
+      {
+        "segment_index": 16,
+        "score": "neutral",
+        "text_preview": "Some slides to go through"
+      },
+      {
+        "segment_index": 17,
+        "score": "neutral",
+        "text_preview": "So this is the 2026 financial plan presentation to council a"
+      },
+      {
+        "segment_index": 18,
+        "score": "neutral",
+        "text_preview": "Our residents today or Wednesday April the 15th 2026"
+      },
+      {
+        "segment_index": 19,
+        "score": "neutral",
+        "text_preview": "Next slide"
+      },
+      {
+        "segment_index": 20,
+        "score": "neutral",
+        "text_preview": "Welcome to the 2026 financial plan hearing for the Iron Rock"
+      },
+      {
+        "segment_index": 21,
+        "score": "neutral",
+        "text_preview": "This prevents presentation provides further information that"
+      },
+      {
+        "segment_index": 22,
+        "score": "negative",
+        "text_preview": "The goal is to help residents understand council and managem"
+      },
+      {
+        "segment_index": 23,
+        "score": "neutral",
+        "text_preview": "Next slide"
+      },
+      {
+        "segment_index": 24,
+        "score": "neutral",
+        "text_preview": "So we're going through some of the assessment and property t"
+      },
+      {
+        "segment_index": 25,
+        "score": "neutral",
+        "text_preview": "mill rate"
+      },
+      {
+        "segment_index": 26,
+        "score": "neutral",
+        "text_preview": "Details that we have on the slide"
+      },
+      {
+        "segment_index": 27,
+        "score": "neutral",
+        "text_preview": "We have a chart here"
+      },
+      {
+        "segment_index": 28,
+        "score": "neutral",
+        "text_preview": "Two charts on the left. We have a table that shows a histori"
+      },
+      {
+        "segment_index": 29,
+        "score": "neutral",
+        "text_preview": "figures for the last 10 years from 2017 to 2026"
+      },
+      {
+        "segment_index": 30,
+        "score": "neutral",
+        "text_preview": "And it shows the assessment"
+      },
+      {
+        "segment_index": 31,
+        "score": "neutral",
+        "text_preview": "The movement in assessment that is the changes in assessment"
+      },
+      {
+        "segment_index": 32,
+        "score": "neutral",
+        "text_preview": "Or that where assessment years"
+      },
+      {
+        "segment_index": 33,
+        "score": "neutral",
+        "text_preview": "In aesthetics"
+      },
+      {
+        "segment_index": 34,
+        "score": "neutral",
+        "text_preview": "So 2026"
+      },
+      {
+        "segment_index": 35,
+        "score": "neutral",
+        "text_preview": "It's not a reassessment here"
+      },
+      {
+        "segment_index": 36,
+        "score": "neutral",
+        "text_preview": "The RM assessment is two billion and 52 million"
+      },
+      {
+        "segment_index": 37,
+        "score": "neutral",
+        "text_preview": "That we have there on the right hand side we have a chart th"
+      },
+      {
+        "segment_index": 38,
+        "score": "neutral",
+        "text_preview": "compares the movement in assessment to the movement in mill "
+      },
+      {
+        "segment_index": 39,
+        "score": "neutral",
+        "text_preview": "And we can see on the far right and 2025"
+      },
+      {
+        "segment_index": 40,
+        "score": "neutral",
+        "text_preview": "When we it was a reassessment here and there was a decrease "
+      },
+      {
+        "segment_index": 41,
+        "score": "neutral",
+        "text_preview": "In 2026 the budget that is presented to council and to our r"
+      },
+      {
+        "segment_index": 42,
+        "score": "neutral",
+        "text_preview": "Is with a proposed"
+      },
+      {
+        "segment_index": 43,
+        "score": "neutral",
+        "text_preview": "Mill rate increase of two percent next slide please"
+      },
+      {
+        "segment_index": 44,
+        "score": "neutral",
+        "text_preview": "On this slide we're showing a comparison of"
+      },
+      {
+        "segment_index": 45,
+        "score": "neutral",
+        "text_preview": "the municipal tax"
+      },
+      {
+        "segment_index": 46,
+        "score": "neutral",
+        "text_preview": "portion of the bill versus the"
+      },
+      {
+        "segment_index": 47,
+        "score": "neutral",
+        "text_preview": "school division education portion which includes the educati"
+      },
+      {
+        "segment_index": 48,
+        "score": "neutral",
+        "text_preview": "So school division tax is 56 percent of the total bill"
+      },
+      {
+        "segment_index": 49,
+        "score": "neutral",
+        "text_preview": "And the RM municipal tax is 44 percent of the tax bill next "
+      },
+      {
+        "segment_index": 50,
+        "score": "neutral",
+        "text_preview": "And here again is a further"
+      },
+      {
+        "segment_index": 51,
+        "score": "neutral",
+        "text_preview": "breakdown of the composition of of tax to our residents"
+      },
+      {
+        "segment_index": 52,
+        "score": "neutral",
+        "text_preview": "On the residential"
+      },
+      {
+        "segment_index": 53,
+        "score": "neutral",
+        "text_preview": "It is broken down on the left hand side we have the municipa"
+      },
+      {
+        "segment_index": 54,
+        "score": "neutral",
+        "text_preview": "To the school tax and the education support levy separately"
+      },
+      {
+        "segment_index": 55,
+        "score": "neutral",
+        "text_preview": "municipal tax 33 percent of the total school division 42 per"
+      },
+      {
+        "segment_index": 56,
+        "score": "neutral",
+        "text_preview": "Education support levy 25 percent"
+      },
+      {
+        "segment_index": 57,
+        "score": "neutral",
+        "text_preview": "And then on the right side of this slide also"
+      },
+      {
+        "segment_index": 58,
+        "score": "neutral",
+        "text_preview": "That is the for the left sides for commercial residential on"
+      },
+      {
+        "segment_index": 59,
+        "score": "neutral",
+        "text_preview": "We have the example for commercial"
+      },
+      {
+        "segment_index": 60,
+        "score": "neutral",
+        "text_preview": "municipal tax 35 percent"
+      },
+      {
+        "segment_index": 61,
+        "score": "neutral",
+        "text_preview": "Education support levy 24 and school division 41 percent nex"
+      },
+      {
+        "segment_index": 62,
+        "score": "neutral",
+        "text_preview": "Here we have"
+      },
+      {
+        "segment_index": 63,
+        "score": "neutral",
+        "text_preview": "examples of how the property tax"
+      },
+      {
+        "segment_index": 64,
+        "score": "neutral",
+        "text_preview": "is calculated"
+      },
+      {
+        "segment_index": 65,
+        "score": "neutral",
+        "text_preview": "and for"
+      }
+    ]
+  },
+  "speaker_turns": [
+    {
+      "speaker_id": "Speaker 1",
+      "start": 2.22,
+      "end": 6.96,
+      "text": "Thank you very much. I'm going to call the meeting to order at exactly 6 p.m"
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 7.56,
+      "end": 11.98,
+      "text": "This is the armed Springfield meeting in agenda for April the 15th of 2026"
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 12.66,
+      "end": 21.8,
+      "text": "Soul titled the 2026 financial plan the hearing all of council is present as well as our financial officer"
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 23.14,
+      "end": 25.14,
+      "text": "CEO assistant CEO"
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 25.14,
+      "end": 28.18,
+      "text": "in the capacity of running the computers and"
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 28.18,
+      "end": 34.9,
+      "text": "And Holly sorry Holly didn't get your whole title there, but I'd say assistant financial officer there"
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 35.58,
+      "end": 40.1,
+      "text": "This is going to be a meeting that's regarding only the financial plan"
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 40.74,
+      "end": 45.18,
+      "text": "Draft for April the 8th. So if we can go to item number three"
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 46.42,
+      "end": 50.58,
+      "text": "Everybody should have a copy of that. We'll have it on there as an overhead"
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 51.18,
+      "end": 53.42,
+      "text": "but the presentation is going to be conducted by"
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 54.14,
+      "end": 56.14,
+      "text": "Our"
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 56.14,
+      "end": 58.62,
+      "text": "Amram and they will turn it over to Amram"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 70.45,
+      "end": 73.53,
+      "text": "Thank you. We have that. Good evening everyone"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 74.81,
+      "end": 77.21,
+      "text": "We're presenting the 2026"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 78.61,
+      "end": 80.61,
+      "text": "Financial plan"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 81.33,
+      "end": 82.61,
+      "text": "We have"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 82.61,
+      "end": 84.61,
+      "text": "Some slides to go through"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 84.69,
+      "end": 89.09,
+      "text": "So this is the 2026 financial plan presentation to council and to"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 89.81,
+      "end": 95.17,
+      "text": "Our residents today or Wednesday April the 15th 2026"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 95.89,
+      "end": 103.52,
+      "text": "Next slide"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 103.52,
+      "end": 107.92,
+      "text": "Welcome to the 2026 financial plan hearing for the Iron Rock Springfield"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 108.56,
+      "end": 114.72,
+      "text": "This prevents presentation provides further information that supports the budgeted figures in the financial plan"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 115.52,
+      "end": 123.2,
+      "text": "The goal is to help residents understand council and management rationale behind the numbers that make up the budget"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 124.16,
+      "end": 125.2,
+      "text": "Next slide"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 125.2,
+      "end": 131.12,
+      "text": "So we're going through some of the assessment and property tax"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 131.76,
+      "end": 133.36,
+      "text": "mill rate"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 133.36,
+      "end": 135.36,
+      "text": "Details that we have on the slide"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 136.32,
+      "end": 138.32,
+      "text": "We have a chart here"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 139.76,
+      "end": 145.6,
+      "text": "Two charts on the left. We have a table that shows a historical assessment"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 146.16,
+      "end": 150.56,
+      "text": "figures for the last 10 years from 2017 to 2026"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 151.76,
+      "end": 153.76,
+      "text": "And it shows the assessment"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 154.48,
+      "end": 160.48,
+      "text": "The movement in assessment that is the changes in assessments from year to year and years that are"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 161.2,
+      "end": 163.2,
+      "text": "Or that where assessment years"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 164.4,
+      "end": 166.16,
+      "text": "In aesthetics"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 166.16,
+      "end": 168.16,
+      "text": "So 2026"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 168.72,
+      "end": 170.72,
+      "text": "It's not a reassessment here"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 171.36,
+      "end": 176.4,
+      "text": "The RM assessment is two billion and 52 million"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 177.12,
+      "end": 180.16,
+      "text": "That we have there on the right hand side we have a chart that"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 181.12,
+      "end": 185.36,
+      "text": "compares the movement in assessment to the movement in mill rate"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 186.24,
+      "end": 189.84,
+      "text": "And we can see on the far right and 2025"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 191.04,
+      "end": 197.12,
+      "text": "When we it was a reassessment here and there was a decrease in mill rates of 3.16 percent"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 198.16,
+      "end": 202.8,
+      "text": "In 2026 the budget that is presented to council and to our residents"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 203.76,
+      "end": 205.76,
+      "text": "Is with a proposed"
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "start": 205.92,
+      "end": 208.96,
+      "text": "Mill rate increase of two percent next slide please"
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "start": 212.9,
+      "end": 216.5,
+      "text": "On this slide we're showing a comparison of"
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "start": 217.3,
+      "end": 219.3,
+      "text": "the municipal tax"
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "start": 219.3,
+      "end": 221.3,
+      "text": "portion of the bill versus the"
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "start": 221.86,
+      "end": 228.1,
+      "text": "school division education portion which includes the education support levy and the levy for the school division"
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "start": 228.82,
+      "end": 232.42,
+      "text": "So school division tax is 56 percent of the total bill"
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "start": 233.22,
+      "end": 239.38,
+      "text": "And the RM municipal tax is 44 percent of the tax bill next slide please"
+    },
+    {
+      "speaker_id": "Speaker 4",
+      "start": 242.8,
+      "end": 244.64,
+      "text": "And here again is a further"
+    },
+    {
+      "speaker_id": "Speaker 4",
+      "start": 245.52,
+      "end": 249.28,
+      "text": "breakdown of the composition of of tax to our residents"
+    },
+    {
+      "speaker_id": "Speaker 4",
+      "start": 250.24,
+      "end": 252.24,
+      "text": "On the residential"
+    },
+    {
+      "speaker_id": "Speaker 4",
+      "start": 252.4,
+      "end": 258.64,
+      "text": "It is broken down on the left hand side we have the municipal tax is when we compare the municipal tax"
+    },
+    {
+      "speaker_id": "Speaker 4",
+      "start": 259.76,
+      "end": 264.08,
+      "text": "To the school tax and the education support levy separately"
+    },
+    {
+      "speaker_id": "Speaker 4",
+      "start": 264.8,
+      "end": 269.28,
+      "text": "municipal tax 33 percent of the total school division 42 percent"
+    },
+    {
+      "speaker_id": "Speaker 4",
+      "start": 269.84,
+      "end": 272.24,
+      "text": "Education support levy 25 percent"
+    },
+    {
+      "speaker_id": "Speaker 5",
+      "start": 274.08,
+      "end": 277.04,
+      "text": "And then on the right side of this slide also"
+    },
+    {
+      "speaker_id": "Speaker 5",
+      "start": 277.6,
+      "end": 281.04,
+      "text": "That is the for the left sides for commercial residential on the right"
+    },
+    {
+      "speaker_id": "Speaker 5",
+      "start": 281.12,
+      "end": 282.72,
+      "text": "We have the example for commercial"
+    },
+    {
+      "speaker_id": "Speaker 5",
+      "start": 283.52,
+      "end": 285.44,
+      "text": "municipal tax 35 percent"
+    },
+    {
+      "speaker_id": "Speaker 5",
+      "start": 285.44,
+      "end": 290.24,
+      "text": "Education support levy 24 and school division 41 percent next slide"
+    },
+    {
+      "speaker_id": "Speaker 6",
+      "start": 292.48,
+      "end": 294.0,
+      "text": "Here we have"
+    },
+    {
+      "speaker_id": "Speaker 6",
+      "start": 294.0,
+      "end": 296.48,
+      "text": "examples of how the property tax"
+    },
+    {
+      "speaker_id": "Speaker 6",
+      "start": 297.84,
+      "end": 299.84,
+      "text": "is calculated"
+    },
+    {
+      "speaker_id": "Speaker 6",
+      "start": 299.84,
+      "end": 301.84,
+      "text": "and for"
+    }
+  ],
+  "insights": {
+    "key_decisions": [
+      "We'll have it on there as an overhead"
+    ],
+    "action_items": [],
+    "risks": [
+      "The goal is to help residents understand council and management rationale behind the numbers that make up the budget",
+      "is calculated"
+    ],
+    "open_questions": [],
+    "dominant_topics": [
+      "council",
+      "our residents",
+      "the movement",
+      "april",
+      "the 2026 financial plan"
+    ],
+    "context_references": 0
+  }
+}

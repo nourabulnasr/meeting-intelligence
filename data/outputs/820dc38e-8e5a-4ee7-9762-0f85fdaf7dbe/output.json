@@ -1,0 +1,39 @@
+{
+  "session_id": "820dc38e-8e5a-4ee7-9762-0f85fdaf7dbe",
+  "meeting_id": 16,
+  "language": "pt",
+  "duration_s": 17.0,
+  "transcript": "No baixinho.",
+  "entities": [],
+  "topics": [
+    "no baixinho"
+  ],
+  "sentiment": {
+    "overall": "neutral",
+    "per_segment": [
+      {
+        "segment_index": 0,
+        "score": "neutral",
+        "text_preview": "No baixinho."
+      }
+    ]
+  },
+  "speaker_turns": [
+    {
+      "speaker_id": "Speaker 1",
+      "start": 16.24,
+      "end": 17.24,
+      "text": "No baixinho."
+    }
+  ],
+  "insights": {
+    "key_decisions": [],
+    "action_items": [],
+    "risks": [],
+    "open_questions": [],
+    "dominant_topics": [
+      "no baixinho"
+    ],
+    "context_references": 0
+  }
+}

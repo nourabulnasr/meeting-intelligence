@@ -1,0 +1,106 @@
+{
+  "version": "1.0",
+  "description": "Ground truth test cases for agent evaluation. Each case contains a reference transcript and correct agent outputs. The evaluation agent matches live transcripts against these cases using Jaccard similarity.",
+  "cases": [
+    {
+      "id": "case_001",
+      "description": "Standard team meeting — one action item with deadline, one risk",
+      "transcript": "Hello everyone. Today we need to discuss the project deadline. Ahmed will prepare the slides by Friday. We also need to review the budget. There is a risk that the vendor may delay delivery.",
+      "expected": {
+        "entities": [
+          {"text": "Ahmed", "label": "PERSON"},
+          {"text": "Friday", "label": "DATE"}
+        ],
+        "action_items": [
+          {
+            "description": "Ahmed will prepare the slides by Friday.",
+            "assignee": "Ahmed",
+            "deadline": "Friday"
+          }
+        ],
+        "risks": [
+          "There is a risk that the vendor may delay delivery."
+        ],
+        "key_decisions": [],
+        "sentiment": "negative"
+      }
+    },
+    {
+      "id": "case_002",
+      "description": "Decision-heavy meeting — architecture choices confirmed",
+      "transcript": "After reviewing all options, we decided to migrate to AWS. The team agreed to use PostgreSQL for the new database. Sarah confirmed the architecture is approved. We will begin migration next Monday. There is a concern the current server may be overloaded during cutover.",
+      "expected": {
+        "entities": [
+          {"text": "Sarah", "label": "PERSON"},
+          {"text": "AWS", "label": "ORG"},
+          {"text": "Monday", "label": "DATE"}
+        ],
+        "action_items": [
+          {
+            "description": "We will begin migration next Monday.",
+            "assignee": null,
+            "deadline": "Monday"
+          }
+        ],
+        "risks": [
+          "There is a concern the current server may be overloaded during cutover."
+        ],
+        "key_decisions": [
+          "we decided to migrate to AWS.",
+          "The team agreed to use PostgreSQL for the new database.",
+          "Sarah confirmed the architecture is approved."
+        ],
+        "sentiment": "positive"
+      }
+    },
+    {
+      "id": "case_003",
+      "description": "Risk-heavy sprint retrospective — multiple blockers and urgent tasks",
+      "transcript": "The sprint went critically behind schedule. We missed the release deadline. There is a risk that the client will cancel the contract. Ahmed must fix the critical bug by tomorrow. Sara should escalate to management immediately. The integration is blocked by a missing API key. We need to resolve this urgent issue.",
+      "expected": {
+        "entities": [
+          {"text": "Ahmed", "label": "PERSON"},
+          {"text": "Sara", "label": "PERSON"},
+          {"text": "tomorrow", "label": "DATE"}
+        ],
+        "action_items": [
+          {
+            "description": "Ahmed must fix the critical bug by tomorrow.",
+            "assignee": "Ahmed",
+            "deadline": "tomorrow"
+          },
+          {
+            "description": "Sara should escalate to management immediately.",
+            "assignee": "Sara",
+            "deadline": null
+          }
+        ],
+        "risks": [
+          "The sprint went critically behind schedule.",
+          "We missed the release deadline.",
+          "There is a risk that the client will cancel the contract.",
+          "The integration is blocked by a missing API key."
+        ],
+        "key_decisions": [],
+        "sentiment": "negative"
+      }
+    },
+    {
+      "id": "case_004",
+      "description": "Brainstorm session — open questions, unclear timeline, mixed sentiment",
+      "transcript": "What is the best approach for user authentication? Should we use OAuth or build our own? The team is unclear on the timeline. Omar suggested we go with Firebase Auth. We need to make a decision by next week. There is an issue with the current login system that is causing user complaints.",
+      "expected": {
+        "entities": [
+          {"text": "Omar", "label": "PERSON"},
+          {"text": "Firebase", "label": "ORG"}
+        ],
+        "action_items": [],
+        "risks": [
+          "There is an issue with the current login system that is causing user complaints."
+        ],
+        "key_decisions": [],
+        "sentiment": "neutral"
+      }
+    }
+  ]
+}

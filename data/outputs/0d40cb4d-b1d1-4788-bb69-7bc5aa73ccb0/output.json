@@ -1,0 +1,99 @@
+{
+  "session_id": "0d40cb4d-b1d1-4788-bb69-7bc5aa73ccb0",
+  "meeting_id": 21,
+  "language": "en",
+  "duration_s": 14.016961451247166,
+  "transcript": "Hello everyone. Today we need to discuss the project deadline. Ahmed will prepare the slides by Friday. We also need to review the budget. There is a risk that the vendor may delay delivery.",
+  "entities": [
+    {
+      "text": "Today",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "Today we need to discuss the project deadline."
+    },
+    {
+      "text": "Ahmed",
+      "label": "PERSON",
+      "frequency": 1,
+      "context": "Ahmed will prepare the slides by Friday."
+    },
+    {
+      "text": "Friday",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "Ahmed will prepare the slides by Friday."
+    }
+  ],
+  "topics": [
+    "the project deadline",
+    "ahmed",
+    "the slides",
+    "friday",
+    "the budget",
+    "a risk",
+    "the vendor",
+    "delivery"
+  ],
+  "sentiment": {
+    "overall": "negative",
+    "per_segment": [
+      {
+        "segment_index": 0,
+        "score": "neutral",
+        "text_preview": "Hello everyone. Today we need to discuss the project deadlin"
+      },
+      {
+        "segment_index": 1,
+        "score": "neutral",
+        "text_preview": "Ahmed will prepare the slides by Friday. We also need to rev"
+      },
+      {
+        "segment_index": 2,
+        "score": "negative",
+        "text_preview": "There is a risk that the vendor may delay delivery."
+      }
+    ]
+  },
+  "speaker_turns": [
+    {
+      "speaker_id": "Speaker 1",
+      "start": 0.0,
+      "end": 4.24,
+      "text": "Hello everyone. Today we need to discuss the project deadline."
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 5.12,
+      "end": 9.92,
+      "text": "Ahmed will prepare the slides by Friday. We also need to review the budget."
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 10.8,
+      "end": 18.24,
+      "text": "There is a risk that the vendor may delay delivery."
+    }
+  ],
+  "insights": {
+    "key_decisions": [],
+    "action_items": [
+      {
+        "description": "Ahmed will prepare the slides by Friday.",
+        "assignee": "Ahmed",
+        "deadline": "Friday"
+      }
+    ],
+    "risks": [
+      "There is a risk that the vendor may delay delivery."
+    ],
+    "open_questions": [],
+    "dominant_topics": [
+      "the project deadline",
+      "ahmed",
+      "the slides",
+      "friday",
+      "the budget"
+    ],
+    "context_references": 2
+  }
+}

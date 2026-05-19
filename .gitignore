@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.db
+*.db-shm
+*.db-wal
+.env
+
+# Node
+ui/node_modules/
+ui/dist/
+ui/.vite/
+
+# Output files
+outputs/
+uploads/
+
+# Audio recordings and downloaded models — too large for GitHub
+data/audio/
+data/samples/
+models/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage

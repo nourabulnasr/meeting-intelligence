@@ -1,0 +1,18 @@
+# Council
+**Date:** 2026-04-19 12:55 | **Duration:** 5.0 min | **Language:** EN
+
+## Topics
+Council, April, Our Residents, The Movement, The 2026 Financial Plan
+
+## Key Decisions
+- We'll have it on there as an overhead
+- So we'll be going through some of the assessment and property tax
+
+## Risks & Concerns
+- Rational behind the numbers that make up the budget
+- is calculated and for
+
+*1 related past meeting(s) found in memory.*
+
+## Full Transcript
+Thank you very much. I'm going to call the meeting to order at exactly 6 p.m This is the armed Springfield meeting in agenda for April the 15th of 2026 So titled the 2026 financial plan the hearing all of council is present as well as our financial officer CEO assistant CEO in the capacity of running the computers and and Holly sorry Holly didn't get your whole title there, but I'd say assistant financial officer there This is going to be a meeting that's regarding only the financial plan draft for April the 8th So if we can go to item number 3 Everybody should have a copy of that. We'll have it on there as an overhead but the presentation is going to be conducted by our our Amram and they will turn it over to Amram Thank you. We have that. Good evening everyone We're presenting the 2026 financial plan We have Some slides to go through So this is the 2026 financial plan presentation to council and to our residents Today or Wednesday April the 15th 2026 Next slide Welcome to the 2026 financial plan hearing for the Iron Rock Springfield This prevents presentation provides for the information that supports the budgeted figures in the financial plan The goal is to help residents understand council and management Rational behind the numbers that make up the budget Next slide So we'll be going through some of the assessment and property tax Emirates Details that we have on the slide We have a chart here Two charts on the left. We have a table that shows a historical assessment figures for the last 10 years from 2017 to 2026 And it shows the assessment The movement in assessment that is the changes in assessments from year to year and years that are Or that where assessment years In aesthetics So 2026 It's not a reassessment here The RM assessment is two billion and 52 million That we have there on the right hand side we have a chart that compares the movement in assessment to the movement in Emirates And we can see on the far right and 2025 When we it was a reassessment here and there was a decrease in Emirates of 3.16 percent In 2026 the budget that is presented to council and to our residents Is with a proposed Emirates increase of 2 percent next slide please On this slide we're showing a comparison of the municipal tax portion of the bill versus the school division education portion which includes the education support levy and the levy for the school division So school division tax is 56 percent of the total bill And the RM municipal tax is 44 percent of the tax bill Next slide please And here again is a further breakdown of the composition of of tax to our residents On the residential It is broken down on the left hand side we have the municipal tax is when we compare the municipal tax To the school tax and the education support levy separately Municipal tax 33 percent of the total school division 42 percent education support levy 25 percent And then on the right side of this slide also That is the for the left sides for commercial residential on the right we have the example for commercial municipal tax 35 percent education support levy 24 and school division 41 percent next slide Here we have examples of how the property tax is calculated and for

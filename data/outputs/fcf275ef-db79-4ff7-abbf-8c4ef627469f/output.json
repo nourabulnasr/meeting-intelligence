@@ -1,0 +1,52 @@
+{
+  "session_id": "fcf275ef-db79-4ff7-abbf-8c4ef627469f",
+  "meeting_id": 17,
+  "language": "en",
+  "duration_s": 36.5,
+  "transcript": "Hi, do you hear me today? I'm going to discuss the financial issues of your pink countries",
+  "entities": [
+    {
+      "text": "today",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "Hi, do you hear me today?"
+    }
+  ],
+  "topics": [
+    "the financial issues",
+    "your pink countries"
+  ],
+  "sentiment": {
+    "overall": "neutral",
+    "per_segment": [
+      {
+        "segment_index": 0,
+        "score": "neutral",
+        "text_preview": "Hi, do you hear me today? I'm going to discuss the financial"
+      }
+    ]
+  },
+  "speaker_turns": [
+    {
+      "speaker_id": "Speaker 1",
+      "start": 11.09,
+      "end": 26.59,
+      "text": "Hi, do you hear me today? I'm going to discuss the financial issues of your pink countries"
+    }
+  ],
+  "insights": {
+    "key_decisions": [],
+    "action_items": [],
+    "risks": [
+      "I'm going to discuss the financial issues of your pink countries"
+    ],
+    "open_questions": [
+      "Hi, do you hear me today?"
+    ],
+    "dominant_topics": [
+      "the financial issues",
+      "your pink countries"
+    ],
+    "context_references": 1
+  }
+}

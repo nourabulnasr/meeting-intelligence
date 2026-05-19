@@ -1,0 +1,108 @@
+{
+  "session_id": "80e8e1c5-f628-4e3c-90e7-6264985cbde2",
+  "meeting_id": 31,
+  "language": "en",
+  "duration_s": 14.016961451247166,
+  "transcript": "Hello everyone. Today we need to discuss the project deadline. Ahmed will prepare the slides by Friday. We also need to review the budget. There is a risk that the vendor may delay delivery.",
+  "entities": [
+    {
+      "text": "Today",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "Today we need to discuss the project deadline."
+    },
+    {
+      "text": "Ahmed",
+      "label": "PERSON",
+      "frequency": 1,
+      "context": "Ahmed will prepare the slides by Friday."
+    },
+    {
+      "text": "Friday",
+      "label": "DATE",
+      "frequency": 1,
+      "context": "Ahmed will prepare the slides by Friday."
+    }
+  ],
+  "topics": [
+    "the project deadline",
+    "the slides",
+    "the budget",
+    "a risk",
+    "the vendor",
+    "delivery"
+  ],
+  "sentiment": {
+    "overall": "negative",
+    "per_segment": [
+      {
+        "segment_index": 0,
+        "score": "neutral",
+        "text_preview": "Hello everyone. Today we need to discuss the project deadlin"
+      },
+      {
+        "segment_index": 1,
+        "score": "negative",
+        "text_preview": "We also need to review the budget. There is a risk that the "
+      }
+    ]
+  },
+  "speaker_turns": [
+    {
+      "speaker_id": "Speaker 1",
+      "start": 0.0,
+      "end": 7.28,
+      "text": "Hello everyone. Today we need to discuss the project deadline. Ahmed will prepare the slides by Friday."
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "start": 8.16,
+      "end": 16.16,
+      "text": "We also need to review the budget. There is a risk that the vendor may delay delivery."
+    }
+  ],
+  "insights": {
+    "key_decisions": [],
+    "action_items": [
+      {
+        "description": "Ahmed will prepare the slides by Friday.",
+        "assignee": "Ahmed",
+        "deadline": "Friday",
+        "priority": {
+          "score": 9,
+          "level": "critical"
+        },
+        "recurring": true
+      }
+    ],
+    "risks": [
+      "There is a risk that the vendor may delay delivery."
+    ],
+    "open_questions": [],
+    "dominant_topics": [
+      "the project deadline",
+      "the slides",
+      "the budget",
+      "a risk",
+      "the vendor"
+    ],
+    "context_references": 8
+  },
+  "decision_manifest": {
+    "generate_summary": true,
+    "generate_actions": true,
+    "generate_risks": true,
+    "generate_decisions": false,
+    "generate_questions": false,
+    "include_full_transcript": false,
+    "export_formats": [
+      "markdown",
+      "json"
+    ],
+    "meeting_type": "status-update",
+    "urgency": {
+      "score": 3,
+      "level": "medium"
+    }
+  }
+}
